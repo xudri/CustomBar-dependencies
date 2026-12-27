@@ -1,0 +1,12 @@
+﻿{
+  "version": 1,
+  "base_url": "https://cdn.jsdelivr.net/gh/xudri/CustomBar-dependencies@main/adhan/",
+  "items": [
+    { "id": "makkah",  "name": "Makkah",          "subtitle": "Masjid al-Haram · Sheikh Ali Mulla", "file": "makkah.mp3",  "bytes": 985900, "fajr": false },
+    { "id": "madinah", "name": "Madinah",         "subtitle": "Masjid an-Nabawi",                   "file": "madinah.mp3", "bytes": 759817, "fajr": false },
+    { "id": "al-aqsa", "name": "Al-Aqsa",         "subtitle": "Masjid al-Aqsa · Jerusalem",         "file": "al-aqsa.mp3", "bytes": 611134, "fajr": false },
+    { "id": "mishary", "name": "Mishary Alafasy", "subtitle": "Kuwait",                             "file": "mishary.mp3", "bytes": 618319, "fajr": false },
+    { "id": "fajr",    "name": "Fajr Adhan",      "subtitle": "Makkah · As-salatu khayrun min an-nawm", "file": "fajr.mp3", "bytes": 896416, "fajr": true },
+    { "id": "takbir",  "name": "Short Takbir",    "subtitle": "Allahu Akbar · 14s clip",            "file": "takbir.mp3",  "bytes": 56524,  "fajr": false }
+  ]
+}
